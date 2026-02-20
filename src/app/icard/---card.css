@@ -1,0 +1,38 @@
+@media print {
+    .idcard_Front {
+        background: red !important;
+        color: #000000;
+    }
+}
+
+/* .idcard_Front{
+    background: red !important;
+    color: #000000;
+} */
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-weight: 700 !important;
+    color-adjust: exact !important;
+  }
+}
+
+@media print {
+  @page {
+    size: 630px 1000px;
+    margin: 0;
+  }
+
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .id-card {
+    width: 630px !important;
+    height: 1000px !important;
+  }
+}
